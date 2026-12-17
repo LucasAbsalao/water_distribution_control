@@ -43,3 +43,18 @@ class TimeSeriesLSTM(nn.Module):
         out, _ = self.lstm(x)
         out = self.linear(out)
         return out
+    
+class MLP_control(nn.Module):
+    
+    def __init__(self, input_features: int, output_features: int, hidden_size: int = 30):
+        super().__init__()
+        self.nn = nn.Sequential(
+            nn.Linear(input_features, hidden_size), 
+            nn.ReLU(),
+            nn.Linear(hidden_size, hidden_size),
+            nn.ReLU(),
+            nn.Linear(hidden_size, output_features)
+        )
+
+    def forward(self, x):
+        return self.nn(x)
