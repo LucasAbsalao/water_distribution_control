@@ -1,0 +1,18 @@
+
+--- Avaliação no Teste ---
+Fluxo  | MSE: 3.221987
+Nível  | Accuracy: 0.9227 | Precision: 0.7675 | Recall: 0.9711
+
+MSE por sensor de fluxo:
+  flux_main: 10.209371
+  flux_1: 2.505960
+  flux_2: 1.679062
+  flux_3: 0.572891
+  flux_4: 1.142650
+
+Métricas por sensor de nível:
+  level_main: Acc=1.0000, Prec=1.0000, Rec=1.0000 | True (1: 983, 0: 0) | Pred (1: 983, 0: 0)
+  level_1: Acc=0.8739, Prec=0.5055, Rec=0.7302 | True (1: 126, 0: 857) | Pred (1: 182, 0: 801)
+  level_2: Acc=0.8708, Prec=0.2983, Rec=1.0000 | True (1: 54, 0: 929) | Pred (1: 181, 0: 802)
+  level_3: Acc=1.0000, Prec=0.0000, Rec=0.0000 | True (1: 0, 0: 983) | Pred (1: 0, 0: 983)
+  level_4: Acc=0.8688, Prec=0.0915, Rec=1.0000 | True (1: 13, 0: 970) | Pred (1: 142, 0: 841)
