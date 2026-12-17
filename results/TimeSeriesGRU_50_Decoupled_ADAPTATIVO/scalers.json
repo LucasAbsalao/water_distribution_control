@@ -1,0 +1,36 @@
+{
+  "input_cols": [
+    "water_pump",
+    "dt"
+  ],
+  "input_min": [
+    0.0,
+    0.0
+  ],
+  "input_max": [
+    255.0,
+    1.0459999999999923
+  ],
+  "flux_cols": [
+    "flux_main",
+    "flux_1",
+    "flux_2",
+    "flux_3",
+    "flux_4"
+  ],
+  "flux_min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "flux_max": [
+    25.0,
+    13.0,
+    12.0,
+    12.0,
+    12.0
+  ],
+  "default_dt": 0.5
+}

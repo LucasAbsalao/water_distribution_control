@@ -1,0 +1,624 @@
+{
+  "best_fitness": 952.0,
+  "best_generation": 15,
+  "input_features": 8,
+  "output_features": 5,
+  "hidden_size": 30,
+  "input_scales": {
+    "pump_strength": 255,
+    "flux1": 13,
+    "flux2": 13,
+    "flux3": 13,
+    "flux4": 13
+  },
+  "system_model_dir": "results/TimeSeriesGRU_70_Decoupled_ADAPTATIVO",
+  "seq_len": 70,
+  "horizon": 500,
+  "generations": 100,
+  "n": 20,
+  "sigma": 0.5,
+  "alpha": 0.05,
+  "seed": 12345,
+  "history": [
+    {
+      "generation": 1,
+      "mean_fitness": 108.525,
+      "generation_best": 564.0,
+      "best_fitness": 564.0
+    },
+    {
+      "generation": 2,
+      "mean_fitness": 119.725,
+      "generation_best": 932.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 3,
+      "mean_fitness": 142.95,
+      "generation_best": 470.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 4,
+      "mean_fitness": 141.9,
+      "generation_best": 897.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 5,
+      "mean_fitness": 142.775,
+      "generation_best": 870.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 6,
+      "mean_fitness": 106.1,
+      "generation_best": 497.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 7,
+      "mean_fitness": 166.075,
+      "generation_best": 902.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 8,
+      "mean_fitness": 104.825,
+      "generation_best": 482.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 9,
+      "mean_fitness": 142.975,
+      "generation_best": 636.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 10,
+      "mean_fitness": 162.175,
+      "generation_best": 903.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 11,
+      "mean_fitness": 117.425,
+      "generation_best": 902.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 12,
+      "mean_fitness": 81.95,
+      "generation_best": 471.0,
+      "best_fitness": 932.0
+    },
+    {
+      "generation": 13,
+      "mean_fitness": 84.15,
+      "generation_best": 942.0,
+      "best_fitness": 942.0
+    },
+    {
+      "generation": 14,
+      "mean_fitness": 171.4,
+      "generation_best": 880.0,
+      "best_fitness": 942.0
+    },
+    {
+      "generation": 15,
+      "mean_fitness": 98.075,
+      "generation_best": 952.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 16,
+      "mean_fitness": 142.15,
+      "generation_best": 637.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 17,
+      "mean_fitness": 67.025,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 18,
+      "mean_fitness": 151.2,
+      "generation_best": 690.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 19,
+      "mean_fitness": 127.625,
+      "generation_best": 474.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 20,
+      "mean_fitness": 141.925,
+      "generation_best": 531.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 21,
+      "mean_fitness": 125.95,
+      "generation_best": 904.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 22,
+      "mean_fitness": 128.8,
+      "generation_best": 475.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 23,
+      "mean_fitness": 138.8,
+      "generation_best": 473.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 24,
+      "mean_fitness": 92.325,
+      "generation_best": 644.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 25,
+      "mean_fitness": 107.55,
+      "generation_best": 904.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 26,
+      "mean_fitness": 140.475,
+      "generation_best": 482.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 27,
+      "mean_fitness": 145.45,
+      "generation_best": 635.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 28,
+      "mean_fitness": 109.725,
+      "generation_best": 616.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 29,
+      "mean_fitness": 106.4,
+      "generation_best": 904.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 30,
+      "mean_fitness": 131.05,
+      "generation_best": 526.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 31,
+      "mean_fitness": 121.425,
+      "generation_best": 686.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 32,
+      "mean_fitness": 105.075,
+      "generation_best": 850.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 33,
+      "mean_fitness": 151.775,
+      "generation_best": 942.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 34,
+      "mean_fitness": 194.9,
+      "generation_best": 893.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 35,
+      "mean_fitness": 111.025,
+      "generation_best": 619.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 36,
+      "mean_fitness": 128.425,
+      "generation_best": 911.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 37,
+      "mean_fitness": 108.3,
+      "generation_best": 480.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 38,
+      "mean_fitness": 195.325,
+      "generation_best": 880.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 39,
+      "mean_fitness": 114.575,
+      "generation_best": 500.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 40,
+      "mean_fitness": 136.45,
+      "generation_best": 942.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 41,
+      "mean_fitness": 150.675,
+      "generation_best": 833.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 42,
+      "mean_fitness": 138.35,
+      "generation_best": 646.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 43,
+      "mean_fitness": 182.425,
+      "generation_best": 904.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 44,
+      "mean_fitness": 138.125,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 45,
+      "mean_fitness": 129.675,
+      "generation_best": 872.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 46,
+      "mean_fitness": 141.725,
+      "generation_best": 901.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 47,
+      "mean_fitness": 156.075,
+      "generation_best": 948.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 48,
+      "mean_fitness": 153.825,
+      "generation_best": 482.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 49,
+      "mean_fitness": 160.475,
+      "generation_best": 884.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 50,
+      "mean_fitness": 172.325,
+      "generation_best": 946.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 51,
+      "mean_fitness": 97.375,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 52,
+      "mean_fitness": 145.0,
+      "generation_best": 480.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 53,
+      "mean_fitness": 128.025,
+      "generation_best": 476.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 54,
+      "mean_fitness": 141.6,
+      "generation_best": 490.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 55,
+      "mean_fitness": 163.1,
+      "generation_best": 950.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 56,
+      "mean_fitness": 150.575,
+      "generation_best": 478.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 57,
+      "mean_fitness": 198.4,
+      "generation_best": 731.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 58,
+      "mean_fitness": 114.475,
+      "generation_best": 701.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 59,
+      "mean_fitness": 119.775,
+      "generation_best": 478.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 60,
+      "mean_fitness": 149.475,
+      "generation_best": 476.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 61,
+      "mean_fitness": 125.075,
+      "generation_best": 889.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 62,
+      "mean_fitness": 140.65,
+      "generation_best": 860.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 63,
+      "mean_fitness": 151.975,
+      "generation_best": 919.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 64,
+      "mean_fitness": 114.2,
+      "generation_best": 634.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 65,
+      "mean_fitness": 171.975,
+      "generation_best": 529.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 66,
+      "mean_fitness": 138.225,
+      "generation_best": 482.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 67,
+      "mean_fitness": 121.375,
+      "generation_best": 593.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 68,
+      "mean_fitness": 178.8,
+      "generation_best": 944.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 69,
+      "mean_fitness": 128.375,
+      "generation_best": 640.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 70,
+      "mean_fitness": 207.125,
+      "generation_best": 936.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 71,
+      "mean_fitness": 145.95,
+      "generation_best": 580.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 72,
+      "mean_fitness": 113.85,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 73,
+      "mean_fitness": 150.825,
+      "generation_best": 901.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 74,
+      "mean_fitness": 144.925,
+      "generation_best": 479.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 75,
+      "mean_fitness": 134.075,
+      "generation_best": 892.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 76,
+      "mean_fitness": 121.625,
+      "generation_best": 519.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 77,
+      "mean_fitness": 141.1,
+      "generation_best": 864.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 78,
+      "mean_fitness": 101.875,
+      "generation_best": 479.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 79,
+      "mean_fitness": 137.925,
+      "generation_best": 856.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 80,
+      "mean_fitness": 85.325,
+      "generation_best": 471.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 81,
+      "mean_fitness": 102.025,
+      "generation_best": 471.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 82,
+      "mean_fitness": 118.05,
+      "generation_best": 951.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 83,
+      "mean_fitness": 159.8,
+      "generation_best": 930.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 84,
+      "mean_fitness": 143.8,
+      "generation_best": 793.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 85,
+      "mean_fitness": 130.575,
+      "generation_best": 475.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 86,
+      "mean_fitness": 129.5,
+      "generation_best": 532.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 87,
+      "mean_fitness": 108.725,
+      "generation_best": 656.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 88,
+      "mean_fitness": 129.4,
+      "generation_best": 660.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 89,
+      "mean_fitness": 83.5,
+      "generation_best": 482.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 90,
+      "mean_fitness": 157.95,
+      "generation_best": 903.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 91,
+      "mean_fitness": 131.375,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 92,
+      "mean_fitness": 125.45,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 93,
+      "mean_fitness": 183.075,
+      "generation_best": 896.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 94,
+      "mean_fitness": 197.9,
+      "generation_best": 663.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 95,
+      "mean_fitness": 131.25,
+      "generation_best": 476.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 96,
+      "mean_fitness": 134.125,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 97,
+      "mean_fitness": 163.8,
+      "generation_best": 900.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 98,
+      "mean_fitness": 146.775,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 99,
+      "mean_fitness": 181.625,
+      "generation_best": 553.0,
+      "best_fitness": 952.0
+    },
+    {
+      "generation": 100,
+      "mean_fitness": 123.025,
+      "generation_best": 477.0,
+      "best_fitness": 952.0
+    }
+  ]
+}

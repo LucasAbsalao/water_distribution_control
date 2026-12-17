@@ -1,0 +1,18 @@
+--- Avaliação no Teste (Decoupled + Block Split + Val Threshold Tuning, sem level_main) ---
+Best Epochs | Flux: 57 | Level: 28
+Thresholds  | {'level_1': 0.63, 'level_2': 0.62, 'level_3': 0.76, 'level_4': 0.45}
+Fluxo       | MSE: 0.420164
+Nível (1-4) | Accuracy: 0.8933 | Precision: 0.4706 | Recall: 0.5198 | F1: 0.4939 | PR-AUC: 0.5007
+
+MSE por sensor de fluxo:
+  flux_main: 1.313685
+  flux_1: 0.230968
+  flux_2: 0.189115
+  flux_3: 0.188682
+  flux_4: 0.178377
+
+Métricas por sensor de nível:
+  level_1 (Thr=0.63): Acc=0.8484, Prec=0.5392, Rec=0.3802, F1=0.4460, PR-AUC=0.4963 | True (1: 597, 0: 3123) | Pred (1: 421, 0: 3299)
+  level_2 (Thr=0.62): Acc=0.9263, Prec=0.4164, Rec=0.4891, F1=0.4498, PR-AUC=0.4470 | True (1: 229, 0: 3491) | Pred (1: 269, 0: 3451)
+  level_3 (Thr=0.76): Acc=0.9583, Prec=0.7168, Rec=0.3971, F1=0.5110, PR-AUC=0.5486 | True (1: 204, 0: 3516) | Pred (1: 113, 0: 3607)
+  level_4 (Thr=0.45): Acc=0.8401, Prec=0.4206, Rec=0.7701, F1=0.5441, PR-AUC=0.5099 | True (1: 461, 0: 3259) | Pred (1: 844, 0: 2876)
